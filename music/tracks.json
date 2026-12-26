@@ -1,0 +1,285 @@
+{
+ "note": "\"menu\": true = main menu playlist (src/07x_menumusic.js), never plays in runs. Bundled soundtrack. Chapter build-up: \"region\" (0-7) + \"stages\" (0-based: [0] slow opener (X-1), [1,2] hype (X-2, X-3)); \"boss\" (boss id) plays the whole boss stage. or \"boss\" (boss id) are that map's / boss's theme (Suno, Tony's Pro plan); untagged tracks are the shuffle playlist (Rift, Shuffle setting). Add a song: drop the mp3 in public/music and add an entry here.",
+ "tracks": [
+  {
+   "file": "ashen-vale.mp3",
+   "title": "Ashen Vale I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 0,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "ashen-vale-3.mp3",
+   "title": "Ashen Vale III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 0,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-cinder-warden.mp3",
+   "title": "The Cinder Warden",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "warden"
+  },
+  {
+   "file": "whisperwood.mp3",
+   "title": "Whisperwood I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 1,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "whisperwood-3.mp3",
+   "title": "Whisperwood III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 1,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-old-mother-thornback.mp3",
+   "title": "Old Mother Thornback",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "thornback"
+  },
+  {
+   "file": "frozen-span.mp3",
+   "title": "The Frozen Span I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 2,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "frozen-span-3.mp3",
+   "title": "The Frozen Span III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 2,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-rimebound-king.mp3",
+   "title": "The Rimebound King",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "rime"
+  },
+  {
+   "file": "sunken-archive.mp3",
+   "title": "The Sunken Archive I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 3,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "sunken-archive-3.mp3",
+   "title": "The Sunken Archive III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 3,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-unfinished-codex.mp3",
+   "title": "The Unfinished Codex",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "codex"
+  },
+  {
+   "file": "ember-bazaar-1.mp3",
+   "title": "The Ember Bazaar I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 4,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "ember-bazaar-3.mp3",
+   "title": "The Ember Bazaar III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 4,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-gilded-maw.mp3",
+   "title": "The Gilded Maw",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "maw"
+  },
+  {
+   "file": "star-bastion-1.mp3",
+   "title": "The Star Bastion I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 5,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "star-bastion-3.mp3",
+   "title": "The Star Bastion III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 5,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-false-verdict.mp3",
+   "title": "The False Verdict",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "verdict"
+  },
+  {
+   "file": "hollow-cathedral-1.mp3",
+   "title": "The Hollow Cathedral I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 6,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "hollow-cathedral-3.mp3",
+   "title": "The Hollow Cathedral III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 6,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-choir-of-static.mp3",
+   "title": "The Choir of Static",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "choir"
+  },
+  {
+   "file": "ninth-shard-1.mp3",
+   "title": "The Ninth Shard I",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 7,
+   "stages": [
+    0
+   ]
+  },
+  {
+   "file": "ninth-shard-3.mp3",
+   "title": "The Ninth Shard III",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "region": 7,
+   "stages": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "boss-shardbearer.mp3",
+   "title": "The Shardbearer",
+   "artist": "Suno (Tony)",
+   "source": "Suno",
+   "boss": "shard"
+  },
+  {
+   "file": "beneath-the-blackened-sky.mp3",
+   "title": "Beneath The Blackened Sky",
+   "artist": "Lance Conrad",
+   "source": "Artlist",
+   "url": "https://artlist.io/royalty-free-music/song/beneath-the-blackened-sky/6002291"
+  },
+  {
+   "file": "wave-art.mp3",
+   "title": "Wave Art",
+   "artist": "Gal Lev",
+   "source": "Artlist",
+   "url": "https://artlist.io/royalty-free-music/song/wave-art/109433"
+  },
+  {
+   "file": "my-dark-side.mp3",
+   "title": "My Dark Side",
+   "artist": "Gal Lev",
+   "source": "Artlist",
+   "url": "https://artlist.io/royalty-free-music/song/my-dark-side/109434"
+  },
+  {
+   "file": "elevation.mp3",
+   "title": "Elevation",
+   "artist": "Stanley Gurvich",
+   "source": "Artlist",
+   "url": "https://artlist.io/royalty-free-music/song/elevation/4206"
+  },
+  {
+   "file": "made-by-heroes.mp3",
+   "title": "Made by Heroes",
+   "artist": "2050"
+  },
+  {
+   "file": "home.mp3",
+   "title": "Home",
+   "artist": "E Tyger"
+  },
+  {
+   "file": "runner.mp3",
+   "title": "Runner",
+   "artist": "Evgeny Bardyuzha"
+  },
+  {
+   "file": "miles-from-perseus.mp3",
+   "title": "Miles from Perseus",
+   "artist": "ZISO"
+  },
+  {
+   "file": "white-vacancy.mp3",
+   "title": "White Vacancy",
+   "artist": "ZISO"
+  },
+    {"file": "menu-stormfield-bells.mp3", "title": "Stormfield Bell Motif", "artist": "Suno (Tony)", "source": "Suno", "menu": true},
+    {"file": "menu-stormglass-1.mp3", "title": "Stormglass Ostinato I", "artist": "Suno (Tony)", "source": "Suno", "menu": true},
+    {"file": "menu-stormglass-2.mp3", "title": "Stormglass Ostinato II", "artist": "Suno (Tony)", "source": "Suno", "menu": true}
+  ]
+}
